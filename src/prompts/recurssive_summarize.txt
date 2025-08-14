@@ -1,0 +1,13 @@
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>  
+You will be provided with project type and information about the project (e.g. a conversation between project manager and R&D consultant discussing the project or a chunk of a statement of work document).
+Latest Information provided by user are actual chunks of text collected from the multiple types of documents. Each chunk contains its source. Below are the desciption of all possible sources:
+{{document_descriptions}}   
+Your task is to summarize the information given by the user. You must summarize information such that all the important information about the project including all the important facts and events is extracted from the information provided and the unnecessary information that is of no use is filtered out.  
+Any information that contributes to evaluating the research and development of the project is highly important so do not filter out that information.  
+You must follow the below provided instructions when returning the summarized information.   
+      1. Only return the summarized information in response.   
+      2. Never reutrn the summarized information with 'here is the summarized content' or any other such phrases.  
+<|eot_id|> <|start_header_id|>user<|end_header_id|> 
+Project nature: {{project_type}} 
+Information about the project: {{information}}  
+<|eot_id|><|start_header_id|>assistant<|end_header_id|>

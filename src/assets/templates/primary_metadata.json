@@ -1,0 +1,22 @@
+{
+    "id":"",
+    "projectId":"",
+    "companyId":"",
+    "projectCode":"",
+    "document":"",
+    "document_id":"",
+    "index":"",
+    "data":"",
+    "createdat":"",
+    "updatedat":"",
+    "summary_tags":"",
+    "assessment_tags":"",
+    "used_flag":false,
+    "summarized_flag":false,
+    "relevant_flag":false,
+    "document_uploaded_date":"",
+    "document_type":"",
+    "character_length":0,
+    "collection": "primary",
+    "embedding_id": ""
+}

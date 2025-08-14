@@ -1,0 +1,18 @@
+{
+    "id":"",
+    "projectId":"",
+    "companyId":"",
+    "chunk_ids":"",
+    "index":"",
+    "data":"",
+    "createdat":"",
+    "updatedat":"",
+    "summary_tags":"",
+    "assessment_tags":"",
+    "latest_flag":false,
+    "summary_section_id":"",
+    "summary_id":"",
+    "character_length":0,
+    "collection": "secondary",
+    "embedding_id": ""
+}

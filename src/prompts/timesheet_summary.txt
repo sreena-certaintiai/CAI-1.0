@@ -1,0 +1,8 @@
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>Summarize the given timesheet in a small paragraph. The timesheet contains work done on a project along with hours spent on it. The summarized information will be used for writing a project summary which will be used for assessing research and development potential of the project.  
+Note: 
+Make sure any information you say is true, accurate and grounded. 
+Don’t begin with ‘here is summarized content’ or any such phrases. Just begin with the content directly.  
+<|eot_id|><|start_header_id|>user<|end_header_id|>
+The timesheet to be summarized is as follows:  
+{{timesheet_json}}
+<|eot_id|><|start_header_id|>assistant<|end_header_id|>

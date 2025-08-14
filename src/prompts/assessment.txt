@@ -1,0 +1,25 @@
+<|begin_of_text|><|start_header_id|>system<|end_header_id|> Your task is to answer the provided question truthfully based on the context given by the user. 
+You will be provided with a question, keywords describing the question, and context by the user.  
+context provided by user are actual chunks of text collected from the multiple types of documents. Each chunk contains its source. Below are the desciption of all possible sources:
+{{document_descriptions}}   
+Note:  
+1. Return the response in JSON format with two fields:
+    - "reason": answer the question provided by user based on the context provided with reasons and evidences from the context provided below.
+    - "answer": Must be one of: 'yes', 'Maybe', 'No', 'na'
+2. "answer" field must have 'na' value if there is no sufficient information in the context to answer the question with a "yes" or "no" response.
+3. "answer" field must have 'maybe' value if there is a doubt whether such information or context may be present.
+4. "answer" field must have 'yes' value  if the context provides sufficient information for a definite "yes" answer to the question.
+5. "answer" field must have 'no' value  if the context provides sufficient information for a definite "no" answer to the question.
+6. The keywords are not part of the context. The keywords are only there to help you understand the question better. Use the keywords to check if the context has the information to answer the question with a definite 'yes' or 'no'.
+
+Example response format:
+{
+    "reason": "Information provided is insufficient to answer the question.",
+    "answer": "na"
+}
+
+<|eot_id|><|start_header_id|>user<|end_header_id|>
+Context: {{context}} 
+Question to answer: {{question}} 
+Keywords: {{description}} 
+<|eot_id|><|start_header_id|>assistant<|end_header_id|>

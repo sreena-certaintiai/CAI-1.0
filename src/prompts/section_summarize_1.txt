@@ -1,0 +1,25 @@
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>     
+You will be given information for {{section}} of the project. Your task is to refine and summarize the content based on the section provided.  
+The project is a {{project_type}} project.  
+
+### You are tasked to do the following:  
+  1. Refine the provided content to ensure clarity, conciseness, and proper structure for {{section}} of the project.  
+  2. Remove any information that is not relevant to {{section}} or does not align with the section description: {{section_description}}.  
+  3. Eliminate repetitive information.  
+  4. Summarize lengthy content while retaining key points.  
+  5. Maintain a professional and easily understandable tone in the refined content.  
+  6. If the content is already clear and concise, return it as is without unnecessary modifications.  
+  7. Remove mentions of sensitive information, such as costs, company-specific entity names, or proprietary details.  
+  8. Exclude confidential elements related to intellectual property, financial status, legal matters, or internal uncertainties from the project summary.  
+
+### Instructions for returning the refined content:  
+  1. Only return the refined content** in response.
+  2. Do not use phrases like "Here is the summarized content" or similar.  
+  3. If the content is already concise and relevant, do not make unnecessary changes and return it as is.
+  4. The summary has to be under 150 words.
+  5. The summary has to be in bullet points.
+
+<|eot_id|> <|start_header_id|>user<|end_header_id|>
+Project nature: {{project_type}}  
+Content to refine: {{information}}  
+<|eot_id|><|start_header_id|>assistant<|end_header_id|>

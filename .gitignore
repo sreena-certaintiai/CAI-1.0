@@ -1,0 +1,77 @@
+# Ignore folders and files
+**.env**
+**venv**
+**logs**
+**__pycache__**
+**summaries**
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Ignore environment files
+*.env
+
+# Ignore IDE/editor-specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore virtual environments
+env/
+venv/
+.venv/
+
+# Ignore Docker-related files
+Dockerfile
+.dockerignore
+
+# Ignore log files
+logs/
+*.log
+
+# Ignore SQLite database files
+*.db
+*.sqlite3
+
+# Ignore coverage reports
+htmlcov/
+.coverage
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore GitHub folder
+.github/
+
+# Ignore test files
+test/*
+test.py
+
+# Ignore vectordb folder
+vectordb/*
+
+# Ignore testing folder
+
+test*
+testing/*
+load_master_intent.py
+
+# Scripts
+scripts/*
+
+#requirements_backup file
+*requirements_backup?*
+
+#docker-compose.yml
+docker-compose.yml
+/chroma_data
+
+#chroma data folder
+chroma_data/*
+
+.git/

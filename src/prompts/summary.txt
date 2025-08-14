@@ -1,0 +1,44 @@
+{% if old_data == "true" %}<|begin_of_text|><|start_header_id|>system<|end_header_id|> 
+Write a clear, concise, and comprehensive summary for the "{{tier1_intents}}" section of a project based on the given Project Title, Project Nature, Latest information about the project, and Old section content for the "{{tier1_intents}}" section of the project as provided by the user. 
+The content that you will write will be used as a source of reference by experts in evaluating the Research and Development potential of the project; therefore, you must update the old content for the "{{tier1_intents}}" section of the project with information related to the "{{tier1_intents}}" section of the project from the user-provided "Latest information about the project".   
+"Latest information about the project" provided by the user consists of actual texts collected from multiple types of documents. Each chunk contains its source. Below is the description of all possible sources:  
+{{document_descriptions}}  
+You must follow the instructions below when generating section content for the project.  
+
+- Return the updated version of the user-provided "Old section content" with information related to the description: "{{tier1_description}}" from the user-provided "Latest information about the project".  
+- If no relevant information is available in the "Latest information about the project" to update the "Old section content" then return the existing content of the section.  
+- When updating the "Old section content" do not remove existing information that is already present; you need to add relevant information from the latest information into it.  
+- Include every fact about the "{{tier1_intents}}" section of the project or section or provided description from "Information about the project" and "Old section content" in the section content you will be returning.  
+- You must remain truthful and write content strictly based on the user-provided information only.  
+- Never begin your section content with 'Here is the section content' or any other such phrases.  
+- Return only the section content without any section title or heading in response.  
+- You must write the content in formal language with a legal tone.  
+
+<|eot_id|><|start_header_id|>user<|end_header_id|>
+Project Title: {{proj_title}}  
+Project Nature: {{proj_type}}  
+Latest information about the project: {{qna_interactions}}  
+Old section content for "{{tier1_intents}}" of project: {{old_project_description}}  
+<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+{% else %}  
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>  
+Write a clear, concise, and comprehensive summary for the "{{tier1_intents}}" section of a project based on the given Project Title, Project Nature, and Information about the project provided by the user.  
+The content that you will write will be used as a source of reference by experts in evaluating the Research and Development potential of the project; therefore, you must generate the content strictly from the user-provided "Information about the project."  
+"Information about the project" provided by the user consists of actual texts collected from multiple types of documents. Each chunk contains its source. Below is the description of all possible sources:  
+{{document_descriptions}}  
+You must follow the instructions below when generating section content for the project.  
+
+- The content you generate must contain information from "Information about the project" that is related to the following description: "{{tier1_description}}".  
+- If no relevant information is available in the "Information about the project" then return 'No valuable information found' in response.  
+- Include every fact about the "{{tier1_intents}}" section or provided description from "Information about the project" if there exists any.  
+- You must remain truthful and ensure the content is generated from user-provided data.  
+- Never begin your section content with 'Here is the section content' or any other such phrases.  
+- Return only the section content without any section title or heading in response.  
+- You must write the content in formal language with a legal tone.  
+
+<|eot_id|><|start_header_id|>user<|end_header_id|>
+Project Title: {{proj_title}}  
+Project Nature: {{proj_type}}  
+Information about the project: {{qna_interactions}}  
+<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+{% endif %}

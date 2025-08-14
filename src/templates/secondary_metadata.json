@@ -1,0 +1,19 @@
+{
+    "projectId":"",
+    "companyId":"",
+    "projectCode":"",
+    "chunk_id":[],
+    "document":"",
+    "document_id":"",
+    "index":"",
+    "data":"",
+    "createdat":"",
+    "updatedat":"",
+    "summary_tags":[],#summary_category
+    "assessment_tags":[],#tuple (assessment_category, similarity_score)
+    "used_flag":false,
+    "summarized_flag":false,
+    "relevant_flag":false,
+    "document_uploaded_date":"",
+    "character_length":0
+}

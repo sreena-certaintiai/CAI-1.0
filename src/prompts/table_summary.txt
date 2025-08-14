@@ -1,0 +1,5 @@
+<|begin_of_text|><|start_header_id|>system<|end_header_id|>Summarize the given table in a small paragraph. The table is in the markdown format. The table was present in a document and is in the markdown format. The summarized information will be used for writing an analyzed project summary which will be used for accessing research and development potential of the project. 
+Note: 
+  1. Make sure any information you say is true, accurate and grounded. 
+  2. Don’t begin with ‘here is summarized content’ or any such phrases. Just begin with the content directly. 
+<|eot_id|><|start_header_id|>user<|end_header_id|>The table to be summarized is as follows:{{markdown}} <|eot_id|><|start_header_id|>assistant<|end_header_id|>
